@@ -48,7 +48,7 @@
     "web components"
   ],
   "scripts": {
-    "build": "auro build",
+    "build": "auro build && auro cem-check --strict",
     "dev": "auro dev -w -s",
     "dev:open": "auro dev -w -s --open",
     "lint": "biome check --no-errors-on-unmatched && stylelint \"./src/**/*.scss\"",
@@ -78,6 +78,7 @@
   "files": [
     "dist/**/*",
     "demo/**/*",
+    "custom-elements.json",
     "CHANGELOG.md",
     "README.md",
     "LICENSE",
