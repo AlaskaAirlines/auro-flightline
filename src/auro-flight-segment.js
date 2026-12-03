@@ -65,6 +65,7 @@ export class AuroFlightSegment extends LitElement {
        */
       destinationCanceled: {
         type: Boolean,
+        attribute: "destinationcanceled",
         reflect: true
       },
 
@@ -89,6 +90,7 @@ export class AuroFlightSegment extends LitElement {
        */
       nextDay: {
         type: Boolean,
+        attribute: "nextday",
         reflect: true
       },
 

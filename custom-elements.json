@@ -37,7 +37,7 @@
                 "text": "boolean"
               },
               "description": "Marks the final leg after the last segment as canceled. Use it on the last segment in a flightline, where it turns the line after the segment red and dashed and the duration text red.",
-              "attribute": "destinationCanceled",
+              "attribute": "destinationcanceled",
               "reflects": true
             },
             {
@@ -70,7 +70,7 @@
                 "text": "boolean"
               },
               "description": "Marks a layover that extends into the next calendar day by showing its duration in red.",
-              "attribute": "nextDay",
+              "attribute": "nextday",
               "reflects": true
             },
             {
@@ -115,7 +115,7 @@
               "fieldName": "canceled"
             },
             {
-              "name": "destinationCanceled",
+              "name": "destinationcanceled",
               "type": {
                 "text": "boolean"
               },
@@ -139,7 +139,7 @@
               "fieldName": "iata"
             },
             {
-              "name": "nextDay",
+              "name": "nextday",
               "type": {
                 "text": "boolean"
               },
@@ -296,34 +296,6 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/color-flightline-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/color-flightline-css.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/color-segment-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/color-segment-css.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
       "path": "src/index.js",
       "declarations": [],
       "exports": [
@@ -350,48 +322,6 @@
       "path": "src/registered.js",
       "declarations": [],
       "exports": []
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/style-flight-segment-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/style-flight-segment-css.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/style-flightline-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/style-flightline-css.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/tokens-css.js",
-      "declarations": [],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "module": "src/tokens-css.js"
-          }
-        }
-      ]
     }
   ]
 }
