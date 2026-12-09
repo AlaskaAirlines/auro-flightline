@@ -13,10 +13,7 @@
           "members": [
             {
               "kind": "method",
-              "name": "_initializeDefaults",
-              "type": {
-                "text": "_initializeDefaults() => void"
-              }
+              "name": "_initializeDefaults"
             },
             {
               "kind": "field",
@@ -88,10 +85,7 @@
                   }
                 }
               ],
-              "description": "Registers the element with the browser under a tag name.",
-              "type": {
-                "text": "register(name?: string = \"auro-flight-segment\") => void"
-              }
+              "description": "Registers the element with the browser under a tag name."
             },
             {
               "kind": "field",
@@ -160,8 +154,7 @@
             "package": "lit"
           },
           "tagName": "auro-flight-segment",
-          "customElement": true,
-          "modulePath": "src/auro-flight-segment.js"
+          "customElement": true
         }
       ],
       "exports": [
@@ -192,10 +185,7 @@
           "members": [
             {
               "kind": "method",
-              "name": "_initializeDefaults",
-              "type": {
-                "text": "_initializeDefaults() => void"
-              }
+              "name": "_initializeDefaults"
             },
             {
               "kind": "field",
@@ -258,10 +248,7 @@
                   }
                 }
               ],
-              "description": "Registers the element with the browser under a tag name.",
-              "type": {
-                "text": "register(name?: string = \"auro-flightline\") => void"
-              }
+              "description": "Registers the element with the browser under a tag name."
             }
           ],
           "attributes": [
@@ -279,8 +266,7 @@
             "package": "lit"
           },
           "tagName": "auro-flightline",
-          "customElement": true,
-          "modulePath": "src/auro-flightline.js"
+          "customElement": true
         }
       ],
       "exports": [
