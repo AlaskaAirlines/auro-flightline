@@ -28,6 +28,7 @@ import tokensCss from "./styles/tokens.scss";
  * <auro-flight-segment iata="ORD" duration="3h 40m"></auro-flight-segment>
  * ```
  * Read about [the difference between a layover and a stopover](https://www.turkishairlines.com/en-int/any-questions/what-is-the-difference-between-a-layover-and-a-stopover/).
+ * @summary One stop on a flightline, shown as a layover with a duration or as a stopover.
  * @customElement auro-flight-segment
  */
 
@@ -54,6 +55,7 @@ export class AuroFlightSegment extends LitElement {
     return {
       /**
        * Marks the segment as canceled. The line leading to the segment is red and dashed, and the segment's marker is red.
+       * @category behavior
        */
       canceled: {
         type: Boolean,
@@ -62,6 +64,7 @@ export class AuroFlightSegment extends LitElement {
 
       /**
        * Marks the final leg after the last segment as canceled. Use it on the last segment in a flightline, where it turns the line after the segment red and dashed and the duration text red.
+       * @category behavior
        */
       destinationCanceled: {
         type: Boolean,
@@ -71,6 +74,7 @@ export class AuroFlightSegment extends LitElement {
 
       /**
        * Sets the layover length shown under the station code, such as `3h 40m`. Don't set it on a stopover, because stopover durations can't be predicted.
+       * @category behavior
        */
       duration: {
         type: String,
@@ -79,6 +83,7 @@ export class AuroFlightSegment extends LitElement {
 
       /**
        * Sets the text shown under the segment's marker, typically a station code such as `SEA`.
+       * @category behavior
        */
       iata: {
         type: String,
@@ -87,6 +92,7 @@ export class AuroFlightSegment extends LitElement {
 
       /**
        * Marks a layover that extends into the next calendar day by showing its duration in red.
+       * @category behavior
        */
       nextDay: {
         type: Boolean,
@@ -104,6 +110,7 @@ export class AuroFlightSegment extends LitElement {
 
       /**
        * Marks the segment as a stopover and shows its marker as an outlined circle. Don't set `duration` on a stopover, because stopover durations can't be predicted.
+       * @category behavior
        */
       stopover: {
         type: Boolean,
