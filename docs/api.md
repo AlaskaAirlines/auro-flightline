@@ -15,14 +15,14 @@ Read about [the difference between a layover and a stopover](https://www.turkish
 
 ### Properties and attributes
 
-| Properties          | Attributes          | Modifiers | Type    | Default | Description                                                                                                                                                                             |
-| ------------------- | ------------------- | --------- | ------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| canceled            | canceled            |           | boolean |         | Marks the segment as canceled. The line leading to the segment is red and dashed, and the segment's marker is red.                                                                      |
-| destinationCanceled | destinationcanceled |           | boolean |         | Marks the final leg after the last segment as canceled. Use it on the last segment in a flightline, where it turns the line after the segment red and dashed and the duration text red. |
-| duration            | duration            |           | string  |         | Sets the layover length shown under the station code, such as `3h 40m`. Don't set it on a stopover, because stopover durations can't be predicted.                                      |
-| iata                | iata                |           | string  |         | Sets the text shown under the segment's marker, typically a station code such as `SEA`.                                                                                                 |
-| nextDay             | nextday             |           | boolean |         | Marks a layover that extends into the next calendar day by showing its duration in red.                                                                                                 |
-| stopover            | stopover            |           | boolean |         | Marks the segment as a stopover and shows its marker as an outlined circle. Don't set `duration` on a stopover, because stopover durations can't be predicted.                          |
+| Properties          | Attributes          | Modifiers | Type    | Default | Category | Description                                                                                                                                                                             |
+| ------------------- | ------------------- | --------- | ------- | ------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| canceled            | canceled            |           | boolean |         | behavior | Marks the segment as canceled. The line leading to the segment is red and dashed, and the segment's marker is red.                                                                      |
+| destinationCanceled | destinationcanceled |           | boolean |         | behavior | Marks the final leg after the last segment as canceled. Use it on the last segment in a flightline, where it turns the line after the segment red and dashed and the duration text red. |
+| duration            | duration            |           | string  |         | behavior | Sets the layover length shown under the station code, such as `3h 40m`. Don't set it on a stopover, because stopover durations can't be predicted.                                      |
+| iata                | iata                |           | string  |         | behavior | Sets the text shown under the segment's marker, typically a station code such as `SEA`.                                                                                                 |
+| nextDay             | nextday             |           | boolean |         | behavior | Marks a layover that extends into the next calendar day by showing its duration in red.                                                                                                 |
+| stopover            | stopover            |           | boolean |         | behavior | Marks the segment as a stopover and shows its marker as an outlined circle. Don't set `duration` on a stopover, because stopover durations can't be predicted.                          |
 
 ### Methods
 
@@ -48,9 +48,9 @@ Shows a flight's layovers and stopovers as dots on a timeline that adapts to its
 
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type    | Default | Description                                                                                                             |
-| ---------- | ---------- | --------- | ------- | ------- | ----------------------------------------------------------------------------------------------------------------------- |
-| canceled   | canceled   |           | boolean |         | Sets the whole flightline to canceled. The line turns red and dashed, and every segment inside it is shown as canceled. |
+| Properties | Attributes | Modifiers | Type    | Default | Category | Description                                                                                                             |
+| ---------- | ---------- | --------- | ------- | ------- | -------- | ----------------------------------------------------------------------------------------------------------------------- |
+| canceled   | canceled   |           | boolean |         | behavior | Sets the whole flightline to canceled. The line turns red and dashed, and every segment inside it is shown as canceled. |
 
 ### Methods
 
@@ -60,6 +60,6 @@ Shows a flight's layovers and stopovers as dots on a timeline that adapts to its
 
 ### Slots
 
-| Name      | Description                                                                      |
-| --------- | -------------------------------------------------------------------------------- |
-| (default) | The `<auro-flight-segment>` elements that make up the flight, one for each stop. |
+| Name      | Category | Description                                                                      |
+| --------- | -------- | -------------------------------------------------------------------------------- |
+| (default) | ui       | The `<auro-flight-segment>` elements that make up the flight, one for each stop. |
