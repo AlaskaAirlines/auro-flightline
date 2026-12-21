@@ -27,9 +27,10 @@ import tokensCss from "./styles/tokens.scss";
  *   <auro-flight-segment iata="SEA" duration="1h 40m"></auro-flight-segment>
  * </auro-flightline>
  * ```
+ * @summary Shows a flight's stops as dots on a timeline, or as a count of stops in narrow spaces.
  * @customElement auro-flightline
  *
- * @slot - The `<auro-flight-segment>` elements that make up the flight, one for each stop.
+ * @slot - The `<auro-flight-segment>` elements that make up the flight, one for each stop. {@category ui}
  */
 
 export class AuroFlightline extends LitElement {
@@ -67,6 +68,7 @@ export class AuroFlightline extends LitElement {
     return {
       /**
        * Sets the whole flightline to canceled. The line turns red and dashed, and every segment inside it is shown as canceled.
+       * @category behavior
        */
       canceled: { 
         type: Boolean, 
