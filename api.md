@@ -16,14 +16,14 @@ Read about [the difference between a layover and a stopover](https://www.turkish
 
 ### Properties and attributes
 
-| Properties          | Attributes          | Modifiers | Type    | Default | Description                                                                                                                                                                             |
-| ------------------- | ------------------- | --------- | ------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| canceled            | canceled            |           | boolean |         | Marks the segment as canceled. The line leading to the segment is red and dashed, and the segment's marker is red.                                                                      |
-| destinationCanceled | destinationcanceled |           | boolean |         | Marks the final leg after the last segment as canceled. Use it on the last segment in a flightline, where it turns the line after the segment red and dashed and the duration text red. |
-| duration            | duration            |           | string  |         | Sets the layover length shown under the station code, such as `3h 40m`. Don't set it on a stopover, because stopover durations can't be predicted.                                      |
-| iata                | iata                |           | string  |         | Sets the text shown under the segment's marker, typically a station code such as `SEA`.                                                                                                 |
-| nextDay             | nextday             |           | boolean |         | Marks a layover that extends into the next calendar day by showing its duration in red.                                                                                                 |
-| stopover            | stopover            |           | boolean |         | Marks the segment as a stopover and shows its marker as an outlined circle. Don't set `duration` on a stopover, because stopover durations can't be predicted.                          |
+| Properties          | Attributes          | Modifiers | Type    | Default | Category | Description                                                                                                                                                                             |
+| ------------------- | ------------------- | --------- | ------- | ------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| canceled            | canceled            |           | boolean |         | behavior | Marks the segment as canceled. The line leading to the segment is red and dashed, and the segment's marker is red.                                                                      |
+| destinationCanceled | destinationcanceled |           | boolean |         | behavior | Marks the final leg after the last segment as canceled. Use it on the last segment in a flightline, where it turns the line after the segment red and dashed and the duration text red. |
+| duration            | duration            |           | string  |         | behavior | Sets the layover length shown under the station code, such as `3h 40m`. Don't set it on a stopover, because stopover durations can't be predicted.                                      |
+| iata                | iata                |           | string  |         | behavior | Sets the text shown under the segment's marker, typically a station code such as `SEA`.                                                                                                 |
+| nextDay             | nextday             |           | boolean |         | behavior | Marks a layover that extends into the next calendar day by showing its duration in red.                                                                                                 |
+| stopover            | stopover            |           | boolean |         | behavior | Marks the segment as a stopover and shows its marker as an outlined circle. Don't set `duration` on a stopover, because stopover durations can't be predicted.                          |
 
 ### Methods
 
@@ -47,9 +47,9 @@ Shows a flight's layovers and stopovers as dots on a timeline that adapts to its
 
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type    | Default | Description                                                                                                             |
-| ---------- | ---------- | --------- | ------- | ------- | ----------------------------------------------------------------------------------------------------------------------- |
-| canceled   | canceled   |           | boolean |         | Sets the whole flightline to canceled. The line turns red and dashed, and every segment inside it is shown as canceled. |
+| Properties | Attributes | Modifiers | Type    | Default | Category | Description                                                                                                             |
+| ---------- | ---------- | --------- | ------- | ------- | -------- | ----------------------------------------------------------------------------------------------------------------------- |
+| canceled   | canceled   |           | boolean |         | behavior | Sets the whole flightline to canceled. The line turns red and dashed, and every segment inside it is shown as canceled. |
 
 ### Methods
 
@@ -59,10 +59,12 @@ Shows a flight's layovers and stopovers as dots on a timeline that adapts to its
 
 ### Slots
 
-| Name      | Description                                                                      |
-| --------- | -------------------------------------------------------------------------------- |
-| (default) | The `<auro-flight-segment>` elements that make up the flight, one for each stop. |
+| Name      | Category | Description                                                                      |
+| --------- | -------- | -------------------------------------------------------------------------------- |
+| (default) | ui       | The `<auro-flight-segment>` elements that make up the flight, one for each stop. |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -76,7 +78,6 @@ Shows a flight's layovers and stopovers as dots on a timeline that adapts to its
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;&lt;/auro-flightline&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -99,7 +100,6 @@ Use `canceled` on a flightline with no segments to show a canceled nonstop fligh
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/canceled.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/canceled.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline canceled&gt;&lt;/auro-flightline&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -120,7 +120,6 @@ When the `canceled` flightline has segments, it shows all of them as canceled. T
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/canceled-segment.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/canceled-segment.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline canceled&gt;
   &lt;auro-flight-segment iata="EWR" duration="3h 40m"&gt;&lt;/auro-flight-segment&gt;
 &lt;/auro-flightline&gt;</code></pre>
@@ -143,7 +142,6 @@ Use `destinationCanceled` on the last segment to show a canceled final leg.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/canceled-destination.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/canceled-destination.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;
   &lt;auro-flight-segment iata="EWR" duration="3h 40m" destinationCanceled&gt;&lt;/auro-flight-segment&gt;
 &lt;/auro-flightline&gt;</code></pre>
@@ -166,7 +164,6 @@ Use `iata` and `duration` to show a station code with the layover duration.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/iata.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/iata.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;
   &lt;auro-flight-segment iata="ORD" duration="3h 40m"&gt;&lt;/auro-flight-segment&gt;
 &lt;/auro-flightline&gt;</code></pre>
@@ -189,7 +186,6 @@ Use `nextDay` to show a layover that extends into the next day.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/next-day.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/next-day.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;
   &lt;auro-flight-segment nextDay iata="ORD" duration="3h 40m"&gt;&lt;/auro-flight-segment&gt;
 &lt;/auro-flightline&gt;</code></pre>
@@ -212,7 +208,6 @@ Use `stopover` to show a stop with no duration.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/stopover.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/stopover.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;
   &lt;auro-flight-segment stopover iata="CDB"&gt;&lt;/auro-flight-segment&gt;
 &lt;/auro-flightline&gt;</code></pre>
@@ -257,7 +252,6 @@ The first example sets the width to `300px`, the second uses the full width of i
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/container-query.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/container-query.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline style="width: 300px"&gt;
   &lt;auro-flight-segment stopover iata="YAK"&gt;&lt;/auro-flight-segment&gt;
   &lt;auro-flight-segment stopover iata="WRG"&gt;&lt;/auro-flight-segment&gt;
@@ -299,7 +293,6 @@ Mix stopover and layover segments in one flightline, as in this flight with one 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/stopover-and-layover.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/stopover-and-layover.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;
   &lt;auro-flight-segment stopover iata="YAK"&gt;&lt;/auro-flight-segment&gt;
   &lt;auro-flight-segment iata="SEA" duration="0h 40m"&gt;&lt;/auro-flight-segment&gt;
@@ -326,7 +319,6 @@ Add as many stopover and layover segments as the route needs, as in this flight 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/multiple-stop-and-layovers.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/multiple-stop-and-layovers.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;
   &lt;auro-flight-segment stopover iata="CDB"&gt;&lt;/auro-flight-segment&gt;
   &lt;auro-flight-segment iata="ANC" duration="1h 30m"&gt;&lt;/auro-flight-segment&gt;
@@ -356,7 +348,6 @@ Set `canceled` on individual segments, and `destinationCanceled` on the last one
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/canceled-stop-and-layovers.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/canceled-stop-and-layovers.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-flightline&gt;
   &lt;auro-flight-segment stopover iata="YAK"&gt;&lt;/auro-flight-segment&gt;
   &lt;auro-flight-segment stopover iata="WRG"&gt;&lt;/auro-flight-segment&gt;
@@ -373,7 +364,6 @@ Restyle the component by changing the values of the following tokens.
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
 &#10;:host {
   --ds-auro-flightline-destination-line-color: var(--ds-advanced-color-flightline-line, #{v.$ds-advanced-color-flightline-line});
@@ -383,4 +373,5 @@ Restyle the component by changing the values of the following tokens.
   --ds-auro-flightline-layover-marker-border-color: var(--ds-advanced-color-flightline-indicator, #{v.$ds-advanced-color-flightline-indicator});
   --ds-auro-flightline-layover-marker-container-color: var(--ds-advanced-color-flightline-indicator, #{v.$ds-advanced-color-flightline-indicator});
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->
